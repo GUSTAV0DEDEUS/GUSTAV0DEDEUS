@@ -1,97 +1,30 @@
-# Hi there! I'm Gustavo de Deus 👋
+<img align="right" src="./profile.png" alt="Gustavo de Deus Conceição" width="144" height="144">
 
+# Gustavo de Deus Conceição
 
-<div align="center">
+**Engenharia de Dados & BI** · São Paulo, Brasil
 
-  ![My Skills](https://skillicons.dev/icons?i=typescript,python,java,dart,linux,aws)
+Sou analista de BI na Simpress. Trabalho com a equipe de Customer Success para definir indicadores, integrar fontes de dados e automatizar tarefas com SQL, Python e Power BI.
 
-</div>
+[Portfólio](https://gustavodecode.com.br/) · [Projetos](https://gustavodecode.com.br/projects) · [Blog](https://gustavodecode.com.br/blog) · [LinkedIn](https://linkedin.com/in/gustavo-de-deus-conceicao)
 
-### About Me  
-🎓 **Education**: Degree in Systems Analysis and Development from Fatec Carapicuíba, with a technical background in Systems Analysis and Development from Etec de Carapicuíba.  
-💻 **Experience**: Academic and professional experience with technologies such as Java, JavaScript, Python, Dart, SQL and NoSQL databases, along with expertise in cloud computing and containerization.  
-📚 **Projects**: Participated in a paid mentoring project, developing a solution for academic material management and monitoring. Additionally, I completed a supervised internship where I automated CRM processes using Python and developed solutions with React and FastAPI.  
-🌱 **Currently Learning**: Enhancing my front-end and back-end development skills, focusing on React, FastAPI, and Spring Boot.  
-💡 **Interests**: Systems development and data analysis.  
+## Projetos
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/gustavo-de-deus-conceicao/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="linkedin logo"  />
-  </a>
-  <a href="https://www.instagram.com/decode0001/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=instagram" height="40" alt="instagram logo"  />
-  </a>
-  <a href="mailto:gustavodedeusconceicao@gmail.com" target="_blank">
-    <img src="https://skillicons.dev/icons?i=gmail" height="40" alt="gmail logo"  />
-  </a>
-</div>
+- **[Leitura de notas fiscais](https://gustavodecode.com.br/projects?p=nf-ocr)**. Combinei Python, OCR e IA para extrair os campos das notas com 90% de precisão e reduzir os custos operacionais em 70%.
+- **[MOE · My Office Experience](https://github.com/Felici4no/MOE)**. Criei com minha equipe um escritório virtual para simular decisões de trabalho em conversas por voz com agentes de IA. [Como construímos o protótipo](https://gustavodecode.com.br/blog/hackathon-unmute-moe).
+- **[São Paulo em Pontos](https://github.com/GUSTAV0DEDEUS/SaoPauloEmPontos)**. Aplicativo em Flutter e Firebase para descobrir eventos e atrações culturais. Ficamos em 2º lugar no Hackathon Visite São Paulo de 2024.
 
----
+## Pesquisa e experiências
 
-<h4 align="left">Frameworks and Libs</h4>
+No [Hackathon Runflow + Oracle](https://gustavodecode.com.br/blog/hackathon-runflow-oracle), nossa equipe ficou em 2º lugar com um agente que classifica leads e mostra o trecho da conversa que fundamenta cada decisão.
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="40" alt="flutter logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=flask" height="40" alt="express logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=fastapi" height="40" alt="express logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="40" alt="spring logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/storybook/storybook-original.svg" height="40" alt="storybook logo"  />
-</div>
+Também sou coautor de um [estudo sobre ozônio em Carapicuíba](https://www.revistarefas.com.br/RevFATECZS/article/view/749). Analisamos dados do IEMA de 2015 a 2021.
 
-<h4 align="left">Tools</h4>
+<details>
+<summary>In English</summary>
 
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=aws" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=docker" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=firebase" height="40" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg" height="40" alt="apache logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/eslint/eslint-original.svg" height="40" alt="eslint logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="40" alt="androidstudio logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=idea" height="40" alt="intellijidea logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=github" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=postman" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=powershell" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=bash" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=git" height="40" alt="github logo"  />
-</div>
+I'm a BI analyst at Simpress in São Paulo, Brazil. I work with the Customer Success team to define metrics, connect data sources and automate reporting with SQL, Python and Power BI. My projects include invoice processing, voice agents and an app for exploring São Paulo.
 
----
+[Portfolio](https://gustavodecode.com.br/) · [LinkedIn](https://linkedin.com/in/gustavo-de-deus-conceicao)
 
-###
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=GUSTAV0DEDEUS&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=GUSTAV0DEDEUS&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div>
-
-###
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=GUSTAV0DEDEUS&radius=16&theme=react&area=true&order=5" height="300" alt="activity-graph graph"  />
-</div>
+</details>
