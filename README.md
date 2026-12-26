@@ -1,30 +1,48 @@
-<img align="right" src="./profile.png" alt="Gustavo de Deus Conceição" width="144" height="144">
+<a href="https://gustavodecode.com.br/"><img src="./assets/header.png" width="100%" alt="Hi there, I'm Gustavo de Deus — Data Engineering &amp; BI"></a>
 
-# Gustavo de Deus Conceição
+<p align="center">
+  <a href="https://gustavodecode.com.br/">Portfolio</a> ·
+  <a href="https://gustavodecode.com.br/projects">Projects</a> ·
+  <a href="https://gustavodecode.com.br/blog">Blog</a> ·
+  <a href="https://gustavodecode.com.br/resume">Résumé</a>
+</p>
 
-**Engenharia de Dados & BI** · São Paulo, Brasil
+<p align="center">
+  <img src="./assets/stack.svg" width="290" alt="Python, TypeScript, Java, Dart, Linux and AWS">
+</p>
 
-Sou analista de BI na Simpress. Trabalho com a equipe de Customer Success para definir indicadores, integrar fontes de dados e automatizar tarefas com SQL, Python e Power BI.
+### About me 👋
 
-[Portfólio](https://gustavodecode.com.br/) · [Projetos](https://gustavodecode.com.br/projects) · [Blog](https://gustavodecode.com.br/blog) · [LinkedIn](https://linkedin.com/in/gustavo-de-deus-conceicao)
+💼 I’m a **BI analyst at Simpress**. I automate Customer Success reports with SQL, Python and Power BI.
 
-## Projetos
+🎓 I graduated from **Fatec Carapicuíba** and now study Information Systems at **Impacta**.
 
-- **[Leitura de notas fiscais](https://gustavodecode.com.br/projects?p=nf-ocr)**. Combinei Python, OCR e IA para extrair os campos das notas com 90% de precisão e reduzir os custos operacionais em 70%.
-- **[MOE · My Office Experience](https://github.com/Felici4no/MOE)**. Criei com minha equipe um escritório virtual para simular decisões de trabalho em conversas por voz com agentes de IA. [Como construímos o protótipo](https://gustavodecode.com.br/blog/hackathon-unmute-moe).
-- **[São Paulo em Pontos](https://github.com/GUSTAV0DEDEUS/SaoPauloEmPontos)**. Aplicativo em Flutter e Firebase para descobrir eventos e atrações culturais. Ficamos em 2º lugar no Hackathon Visite São Paulo de 2024.
+🧾 My [invoice reader](https://gustavodecode.com.br/projects?p=nf-ocr) achieved **90% accuracy** on Brazilian invoices and cut processing costs by **70%**.
 
-## Pesquisa e experiências
+🏆 My teams placed second at two hackathons, [Visite São Paulo 2024](https://github.com/GUSTAV0DEDEUS/SaoPauloEmPontos) and [Runflow + Oracle 2026](https://gustavodecode.com.br/blog/hackathon-runflow-oracle).
 
-No [Hackathon Runflow + Oracle](https://gustavodecode.com.br/blog/hackathon-runflow-oracle), nossa equipe ficou em 2º lugar com um agente que classifica leads e mostra o trecho da conversa que fundamenta cada decisão.
+📊 I co-authored a [study of ozone levels in Carapicuíba](https://www.revistarefas.com.br/RevFATECZS/article/view/749) using air quality data from 2015 to 2021.
 
-Também sou coautor de um [estudo sobre ozônio em Carapicuíba](https://www.revistarefas.com.br/RevFATECZS/article/view/749). Analisamos dados do IEMA de 2015 a 2021.
+<p align="center">
+  <a href="https://www.linkedin.com/in/gustavo-de-deus-conceicao/"><img src="./assets/linkedin.svg" width="38" alt="LinkedIn"></a>&nbsp;
+  <a href="https://www.instagram.com/decode0001/"><img src="./assets/instagram.svg" width="38" alt="Instagram"></a>
+</p>
 
-<details>
-<summary>In English</summary>
+---
 
-I'm a BI analyst at Simpress in São Paulo, Brazil. I work with the Customer Success team to define metrics, connect data sources and automate reporting with SQL, Python and Power BI. My projects include invoice processing, voice agents and an app for exploring São Paulo.
+#### Frameworks and libraries
 
-[Portfolio](https://gustavodecode.com.br/) · [LinkedIn](https://linkedin.com/in/gustavo-de-deus-conceicao)
+<img src="./assets/frameworks.svg" width="290" alt="FastAPI, Flask, React, Next.js, Flutter and Spring">
 
-</details>
+#### Databases and tools
+
+<img src="./assets/tools.svg" width="389" alt="PostgreSQL, MongoDB, MySQL, Docker, Git, GitHub Actions, Azure and Figma">
+
+---
+
+<p align="center">
+  <img src="./assets/overview.svg" width="396" alt="Public repositories, stars, contributions and active days">
+  <img src="./assets/languages.svg" width="396" alt="Most used languages by code size in my public repositories">
+  <br>
+  <img src="./assets/activity.svg" width="800" alt="Monthly GitHub contributions over the last 12 months">
+</p>

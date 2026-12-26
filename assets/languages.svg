@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="236" viewBox="0 0 470 236" font-family="Arial, Helvetica, sans-serif">
+<title>Languages by code size</title>
+<rect width="100%" height="100%" fill="#161616" rx="12"/>
+<text x="24" y="37" font-size="21" fill="#fffafa" text-anchor="start">Languages by code size</text>
+<rect x="24" y="65" width="160.30430640538444" height="12" fill="#DA5B0B"/><circle cx="29" cy="111" r="5" fill="#DA5B0B"/><text x="43" y="116" font-size="16" fill="#fffafa" text-anchor="start">Jupyter Notebook</text><text x="235" y="116" font-size="16" fill="#cbc8c8" text-anchor="end">38.0%</text>
+<rect x="184.30430640538444" y="65" width="91.76602891872477" height="12" fill="#b07219"/><circle cx="267" cy="111" r="5" fill="#b07219"/><text x="281" y="116" font-size="16" fill="#fffafa" text-anchor="start">Java</text><text x="446" y="116" font-size="16" fill="#cbc8c8" text-anchor="end">21.7%</text>
+<rect x="276.07033532410924" y="65" width="59.13779472147443" height="12" fill="#00B4AB"/><circle cx="29" cy="149" r="5" fill="#00B4AB"/><text x="43" y="154" font-size="16" fill="#fffafa" text-anchor="start">Dart</text><text x="235" y="154" font-size="16" fill="#cbc8c8" text-anchor="end">14.0%</text>
+<rect x="335.2081300455837" y="65" width="23.850536419320697" height="12" fill="#e34c26"/><circle cx="267" cy="149" r="5" fill="#e34c26"/><text x="281" y="154" font-size="16" fill="#fffafa" text-anchor="start">HTML</text><text x="446" y="154" font-size="16" fill="#cbc8c8" text-anchor="end">5.7%</text>
+<rect x="359.0586664649044" y="65" width="22.315889841022674" height="12" fill="#f1e05a"/><circle cx="29" cy="187" r="5" fill="#f1e05a"/><text x="43" y="192" font-size="16" fill="#fffafa" text-anchor="start">JavaScript</text><text x="235" y="192" font-size="16" fill="#cbc8c8" text-anchor="end">5.3%</text>
+<rect x="381.37455630592706" y="65" width="64.62544369407298" height="12" fill="#8a8989"/><circle cx="267" cy="187" r="5" fill="#8a8989"/><text x="281" y="192" font-size="16" fill="#fffafa" text-anchor="start">Other</text><text x="446" y="192" font-size="16" fill="#cbc8c8" text-anchor="end">15.3%</text>
+</svg>
