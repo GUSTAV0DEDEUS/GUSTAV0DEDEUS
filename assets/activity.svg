@@ -2,8 +2,8 @@
 <title>Monthly contributions</title>
 <rect width="100%" height="100%" fill="#161616" rx="12"/>
 <text x="24" y="37" font-size="21" fill="#fffafa" text-anchor="start">Monthly contributions</text>
-<text x="922" y="37" font-size="15" fill="#cbc8c8" text-anchor="end">Through 26 Dec 2026</text><path d="M44 187 L44,179 122,122 200,94 278,163 356,174 434,187 512,187 590,186 668,187 746,82 824,164 902,183 L902 187Z" fill="#2b2b2b"/>
-  <polyline points="44,179 122,122 200,94 278,163 356,174 434,187 512,187 590,186 668,187 746,82 824,164 902,183" stroke="#fffafa" stroke-width="2" fill="none"/><circle cx="44" cy="179" r="4" fill="#fffafa"/><text x="44" y="165" font-size="21" fill="#fffafa" text-anchor="middle">11</text><text x="44" y="222" font-size="20" fill="#cbc8c8" text-anchor="middle">Jan</text>
+<text x="922" y="37" font-size="15" fill="#cbc8c8" text-anchor="end">Through 28 Dec 2026</text><path d="M44 187 L44,179 122,122 200,94 278,163 356,174 434,187 512,187 590,186 668,187 746,82 824,164 902,179 L902 187Z" fill="#2b2b2b"/>
+  <polyline points="44,179 122,122 200,94 278,163 356,174 434,187 512,187 590,186 668,187 746,82 824,164 902,179" stroke="#fffafa" stroke-width="2" fill="none"/><circle cx="44" cy="179" r="4" fill="#fffafa"/><text x="44" y="165" font-size="21" fill="#fffafa" text-anchor="middle">11</text><text x="44" y="222" font-size="20" fill="#cbc8c8" text-anchor="middle">Jan</text>
 <circle cx="122" cy="122" r="4" fill="#fffafa"/><text x="122" y="108" font-size="21" fill="#fffafa" text-anchor="middle">91</text><text x="122" y="222" font-size="20" fill="#cbc8c8" text-anchor="middle">Feb</text>
 <circle cx="200" cy="94" r="4" fill="#fffafa"/><text x="200" y="80" font-size="21" fill="#fffafa" text-anchor="middle">131</text><text x="200" y="222" font-size="20" fill="#cbc8c8" text-anchor="middle">Mar</text>
 <circle cx="278" cy="163" r="4" fill="#fffafa"/><text x="278" y="149" font-size="21" fill="#fffafa" text-anchor="middle">34</text><text x="278" y="222" font-size="20" fill="#cbc8c8" text-anchor="middle">Apr</text>
@@ -14,5 +14,5 @@
 <circle cx="668" cy="187" r="4" fill="#fffafa"/><text x="668" y="173" font-size="21" fill="#fffafa" text-anchor="middle">0</text><text x="668" y="222" font-size="20" fill="#cbc8c8" text-anchor="middle">Sep</text>
 <circle cx="746" cy="82" r="4" fill="#fffafa"/><text x="746" y="68" font-size="21" fill="#fffafa" text-anchor="middle">148</text><text x="746" y="222" font-size="20" fill="#cbc8c8" text-anchor="middle">Oct</text>
 <circle cx="824" cy="164" r="4" fill="#fffafa"/><text x="824" y="150" font-size="21" fill="#fffafa" text-anchor="middle">32</text><text x="824" y="222" font-size="20" fill="#cbc8c8" text-anchor="middle">Nov</text>
-<circle cx="902" cy="183" r="4" fill="#fffafa"/><text x="902" y="169" font-size="21" fill="#fffafa" text-anchor="middle">5</text><text x="902" y="222" font-size="20" fill="#cbc8c8" text-anchor="middle">Dec</text>
+<circle cx="902" cy="179" r="4" fill="#fffafa"/><text x="902" y="165" font-size="21" fill="#fffafa" text-anchor="middle">11</text><text x="902" y="222" font-size="20" fill="#cbc8c8" text-anchor="middle">Dec</text>
 </svg>
